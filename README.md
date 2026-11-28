@@ -1,5 +1,7 @@
-# FrontEndProject2019
+# Front End Project 2019
 
-This project is a tourist guide website front-end only. The technologies used are HTML, CSS and JS and Bootstrap.
+A tourist guide website, front end only.
+
+**Built with:** HTML, CSS, JavaScript, Bootstrap
 
 _Last worked on in November 2019._
